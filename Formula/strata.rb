@@ -29,6 +29,8 @@ class Strata < Formula
 
   def install
     bin.install Dir["strata-*"].first => "strata"
+    # Release assets download without the executable bit
+    chmod 0755, bin/"strata"
     generate_completions_from_executable(bin/"strata", "complete")
   end
 
