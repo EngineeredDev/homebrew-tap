@@ -2,28 +2,28 @@
 class Strata < Formula
   desc "Stacked GitHub pull requests from plain git branches, without force-pushes"
   homepage "https://github.com/EngineeredDev/strata"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/EngineeredDev/strata/releases/download/v0.1.0/strata-darwin-arm64"
-      sha256 "cc44c3b1c32b533f9c01e3c1ed791316c7122a8430a558d6087f2439b63dc131"
+      url "https://github.com/EngineeredDev/strata/releases/download/v0.2.0/strata-darwin-arm64"
+      sha256 "dbdf2426a178132de9915eb5eb30be518e5fec718c97cd4a547b6aeacbf98a7d"
     end
     on_intel do
-      url "https://github.com/EngineeredDev/strata/releases/download/v0.1.0/strata-darwin-x64"
-      sha256 "4e16792ec83fef52910f3abe82940bf9fe194d07323e62fed5175fe7b8e7bb31"
+      url "https://github.com/EngineeredDev/strata/releases/download/v0.2.0/strata-darwin-x64"
+      sha256 "f06605ad0870bafa7d5a67ec5dcbf9ed5bd49259dcd3c3425cabf15ff51272ff"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/EngineeredDev/strata/releases/download/v0.1.0/strata-linux-arm64"
-      sha256 "abab0680ba3ca089e5a3856f3934c56e8e406a92641a2e9cf3bc9f4303f6b8b8"
+      url "https://github.com/EngineeredDev/strata/releases/download/v0.2.0/strata-linux-arm64"
+      sha256 "ccf0cd1e363fcf17843720d223c17a6ab4031c32cf7dd016ef7e5b1afcbae9dd"
     end
     on_intel do
-      url "https://github.com/EngineeredDev/strata/releases/download/v0.1.0/strata-linux-x64"
-      sha256 "69ffffe6b4454f215ff1f959fcf9bc94b356af1a1accd5963962c17b3f450403"
+      url "https://github.com/EngineeredDev/strata/releases/download/v0.2.0/strata-linux-x64"
+      sha256 "9df8cd32582a63045dadd3e27d8b338bf0b11125deaa80d29c2edcc34966167a"
     end
   end
 
